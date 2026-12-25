@@ -1,5 +1,5 @@
 public abstract class TangibleAsset{
-  private Strinf name;
+  private String name;
   private int price;
   private String color;
 
